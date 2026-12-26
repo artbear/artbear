@@ -2,19 +2,24 @@
 
 # Артур Аюханов
 
-Я технический директор [Инфостарта](https://infostart.ru/lab/about/) и разработчик инструментов для 1С и OneScript. Автоматизирую тестирование с 2003 года.
+Я технический директор [Инфостарта](https://infostart.ru/lab/about/) и разработчик инструментов для 1С и OneScript.
+
+Занимаюсь внедрением DevOps-практик, в т.ч. версионный контроль, тестирование, ci/cd в мир 1С с 2003 года.
 
 ## Статический анализ кода 1С
 
-Для [BSL Language Server](https://github.com/1c-syntax/bsl-language-server) я написал **[28 правил](BSL-LS.md)**. Из них **25** уже вошли в проект, ещё **3** — в открытых PR.
+Для [BSL Language Server](https://github.com/1c-syntax/bsl-language-server) я с нуля написал **[28 правил](BSL-LS.md)**. Из них **25** уже вошли в проект, ещё **3** — в открытых PR.
+
+Доработал **[40 правил других авторов](BSL-LS.md#доработки-правил-других-авторов)**. Для **20** из них команда проекта приняла мои изменения.
 
 Зачем печатной форме отключать безопасный режим, если она только читает данные из базы? Во время [ревью более 1500 решений](https://infostart.ru/1c/articles/2085824/) я не раз задавал этот вопрос. Чтобы находить такие вызовы автоматически, я [написал правило `DisableSafeMode`](https://github.com/1c-syntax/bsl-language-server/pull/3109).
 
-[Мои открытые PR в BSL LS](https://github.com/1c-syntax/bsl-language-server/pulls?q=is%3Apr+is%3Aopen+author%3Aartbear) · [Закрытые PR](https://github.com/1c-syntax/bsl-language-server/pulls?q=is%3Apr+is%3Aclosed+author%3Aartbear)
+**Мои PR в BSL LS** на 26 декабря 2026 года · [Всего 93](https://github.com/1c-syntax/bsl-language-server/pulls?q=is%3Apr+author%3Aartbear) · [Открыто 9](https://github.com/1c-syntax/bsl-language-server/pulls?q=is%3Apr+is%3Aopen+author%3Aartbear) · [Закрыто 84](https://github.com/1c-syntax/bsl-language-server/pulls?q=is%3Apr+is%3Aclosed+author%3Aartbear)
 
 ## Инструменты для 1С и OneScript
 
 - **[vanessa-runner](https://github.com/vanessa-opensource/vanessa-runner)** собирает конфигурацию, обновляет базу и запускает тесты в CI.
+- **[xUnitFor1C](https://github.com/xDrivenDevelopment/xUnitFor1C)** — первый на GitHub проект для тестирования в 1С. Я его основатель и мейнтейнер с 2012 года.
 - **[Vanessa-ADD](https://github.com/vanessa-opensource/add)** проверяет, открываются ли формы 1С, и выполняет сценарии на Gherkin.
 - **[1BDD](https://github.com/artbear/1bdd)** запускает тесты для OneScript. Вот [как проверить вывод команды и код возврата](https://github.com/artbear/1bdd/blob/develop/features/lib/ВыполнениеКоманд.feature).
 

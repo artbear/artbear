@@ -1,6 +1,8 @@
-# Мои правила для BSL Language Server
+# Мой вклад в BSL Language Server
 
-На 26 декабря 2026 года я написал **28 правил**. Из них **25** вошли в [основную ветку проекта](https://github.com/1c-syntax/bsl-language-server/tree/develop/docs/diagnostics), ещё **3** предложил в [открытых PR](https://github.com/1c-syntax/bsl-language-server/pulls?q=is%3Apr+is%3Aopen+author%3Aartbear). Доработки существующих правил в этот подсчёт не включал.
+К 26 декабря 2026 года я написал с нуля **28 правил** и [доработал 40 правил других авторов](#доработки-правил-других-авторов). В [основную ветку проекта](https://github.com/1c-syntax/bsl-language-server/tree/develop/docs/diagnostics) вошли **25** моих правил и изменения к **20** существующим.
+
+**Мои PR** · [Всего 93](https://github.com/1c-syntax/bsl-language-server/pulls?q=is%3Apr+author%3Aartbear) · [Открыто 9](https://github.com/1c-syntax/bsl-language-server/pulls?q=is%3Apr+is%3Aopen+author%3Aartbear) · [Закрыто 84](https://github.com/1c-syntax/bsl-language-server/pulls?q=is%3Apr+is%3Aclosed+author%3Aartbear)
 
 ## Три правила в открытых PR
 
@@ -58,3 +60,34 @@
 | [Ошибки при записи в журнал регистрации](https://1c-syntax.github.io/bsl-language-server/diagnostics/UsageWriteLogEvent/) | [#1574](https://github.com/1c-syntax/bsl-language-server/pull/1574) |
 | [Ошибки при вызове `СтрШаблон`](https://1c-syntax.github.io/bsl-language-server/diagnostics/IncorrectUseOfStrTemplate/) | [#1567](https://github.com/1c-syntax/bsl-language-server/pull/1567) |
 | [Несколько пустых строк подряд](https://1c-syntax.github.io/bsl-language-server/diagnostics/ConsecutiveEmptyLines/) | [#1030](https://github.com/1c-syntax/bsl-language-server/pull/1030) |
+
+## Доработки правил других авторов
+
+В своих PR я менял код, быстрые исправления или уровень важности **40 правил**. Каждое правило учитывал один раз, даже если дорабатывал его в нескольких PR. Правки только в документации, тестах и текстах сообщений в подсчёт не включал.
+
+### Изменения приняты для 20 правил
+
+- Расширил поиск магических чисел и дат в аргументах методов в [MagicNumber](https://github.com/1c-syntax/bsl-language-server/pull/3210) и [MagicDate](https://github.com/1c-syntax/bsl-language-server/pull/3207).
+- Добавил проверку вызовов `НайтиПоНомеру` в [UsingFindElementByString](https://github.com/1c-syntax/bsl-language-server/pull/3192), поиск запрещённых слов в комментариях в [BadWords](https://github.com/1c-syntax/bsl-language-server/pull/3190) и проверку модулей объектов в [UnusedLocalMethod](https://github.com/1c-syntax/bsl-language-server/pull/3112).
+- Исправил ложные срабатывания [IncorrectLineBreak](https://github.com/1c-syntax/bsl-language-server/pull/2860) и [RefOveruse](https://github.com/1c-syntax/bsl-language-server/pull/2825). В последнем также исправил [проверку табличных частей](https://github.com/1c-syntax/bsl-language-server/pull/2808) и [сбой при совпадении псевдонимов](https://github.com/1c-syntax/bsl-language-server/pull/2822).
+- Изменил важность с Critical на Major в [UsingLikeInQuery](https://github.com/1c-syntax/bsl-language-server/pull/1783) и [IncorrectUseLikeInQuery](https://github.com/1c-syntax/bsl-language-server/pull/1785).
+- Ускорил обработку строк в [UsingHardcodePath и UsingHardcodeSecretInformation](https://github.com/1c-syntax/bsl-language-server/pull/1569) и [UsingHardcodeNetworkAddress](https://github.com/1c-syntax/bsl-language-server/pull/1565).
+- Оптимизировал [IsInRoleMethod](https://github.com/1c-syntax/bsl-language-server/pull/1261), [MissingSpace](https://github.com/1c-syntax/bsl-language-server/pull/1199), [InvalidCharacterInFile](https://github.com/1c-syntax/bsl-language-server/pull/1082) и [UsingServiceTag](https://github.com/1c-syntax/bsl-language-server/pull/1042).
+- Доработал обработку директив компиляции в [FormDataToValue и SeveralCompilerDirectives](https://github.com/1c-syntax/bsl-language-server/pull/1198).
+- Уточнил проверку условий в [UnsafeSafeModeMethodCall](https://github.com/1c-syntax/bsl-language-server/pull/1155) и исправил регулярное выражение в [TimeoutsInExternalResources](https://github.com/1c-syntax/bsl-language-server/pull/1094).
+
+### Ещё 3 правила в открытых PR
+
+- [ServerCallsInFormEvents](https://github.com/1c-syntax/bsl-language-server/pull/5059) — учёт контекстных серверных вызовов в событиях формы.
+- [UnusedLocalVariable](https://github.com/1c-syntax/bsl-language-server/pull/5027) — поиск неиспользуемых переменных в модулях форм, объектов и наборов записей.
+- [UsingObjectNotAvailableUnix](https://github.com/1c-syntax/bsl-language-server/pull/5010) — проверка вызовов `GetCOMObject`.
+
+В [PR #5011](https://github.com/1c-syntax/bsl-language-server/pull/5011) я предложил ещё одну доработку `UsingFindElementByString`. Это правило уже учтено среди 20 выше.
+
+### Для 17 правил PR закрыты без слияния
+
+- [#1054](https://github.com/1c-syntax/bsl-language-server/pull/1054) — вынес общую логику быстрых исправлений. Из 11 правил в этом PR 9 учитываю здесь — `CanonicalSpellingKeywords`, `CommentedCode`, `DeprecatedTypeManagedForm`, `EmptyRegion`, `EmptyStatement`, `OneStatementPerLine`, `SemicolonPresence`, `SpaceAtStartComment` и `UsingThisForm`.
+- [#2826](https://github.com/1c-syntax/bsl-language-server/pull/2826) — адаптировал к изменениям в mdclasses 5 правил других авторов — `ForbiddenMetadataName`, `MetadataObjectNameLength`, `RedundantAccessToObject`, `SameMetadataObjectAndChildNames` и `ServerSideExportFormMethod`.
+- [#1564](https://github.com/1c-syntax/bsl-language-server/pull/1564) — добавил кеширование в `DeprecatedMethodCall`.
+- [#1447](https://github.com/1c-syntax/bsl-language-server/pull/1447) — добавил исключение для метода БСП в `MissingTemporaryFileDeletion`.
+- [#1117](https://github.com/1c-syntax/bsl-language-server/pull/1117) — изменил обработку директив компиляции в `UsingSynchronousCalls`.
