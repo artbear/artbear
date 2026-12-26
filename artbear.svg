@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 180" width="1000" height="180">
+  <title>Медведь с ноутбуком под созвездием в форме веток Git</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#102440"/>
+      <stop offset=".52" stop-color="#286080"/>
+      <stop offset="1" stop-color="#6acbb6"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#67c2bf"/>
+      <stop offset="1" stop-color="#23547c"/>
+    </linearGradient>
+    <linearGradient id="fur" x2=".95" y2=".3">
+      <stop stop-color="#ffc372"/>
+      <stop offset=".45" stop-color="#bc663f"/>
+      <stop offset="1" stop-color="#783f37"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffb965" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ffb965" stop-opacity="0"/>
+    </radialGradient>
+    <path id="pine" d="M0 0-7 23-3 21-12 37-6 34-17 53-9 49-21 70-3 65-3 79H3V65L21 70 9 49 17 53 6 34 12 37 3 21 7 23Z"/>
+    <path id="star" d="M0-6 1.4-1.4 6 0 1.4 1.4 0 6-1.4 1.4-6 0-1.4-1.4Z"/>
+  </defs>
+
+  <!-- Луна и звёзды -->
+  <path fill="url(#sky)" d="M0 0H1000V130H0Z"/>
+  <circle cx="185" cy="79" r="127" fill="url(#glow)"/>
+  <circle cx="185" cy="79" r="43" fill="#ffe5a0"/>
+  <g fill="#e1fff6">
+    <use xlink:href="#star" x="85" y="38"/>
+    <use xlink:href="#star" x="254" y="28"/>
+    <use xlink:href="#star" x="522" y="19"/>
+    <use xlink:href="#star" x="681" y="45"/>
+    <use xlink:href="#star" x="857" y="26"/>
+    <path stroke="#cee5f4" stroke-linecap="round" stroke-width="2.6" d="M49 17h0m65 52h0m12-43h0m66-12h0m47 45h0m55-44h0m66 21h0m42-20h0m46 32h0m59-4h0m58-10h0m77-14h0m20 46h0m59-42h0m81-8h0m78 38h0m42-33h0"/>
+  </g>
+
+  <!-- Ветки Git -->
+  <g stroke="#9cf6dd" fill="#1b465f" stroke-width="2.5">
+    <path d="M302 66H605M364 66C392 66 390 30 418 30H474C502 30 500 66 528 66" fill="none"/>
+    <circle cx="302" cy="66" r="5"/>
+    <circle cx="364" cy="66" r="6"/>
+    <circle cx="418" cy="30" r="5"/>
+    <circle cx="474" cy="30" r="5"/>
+    <circle cx="446" cy="66" r="5"/>
+    <circle cx="528" cy="66" r="6"/>
+  </g>
+  <circle cx="605" cy="66" r="23" fill="#72ffbd" opacity=".14"/>
+  <circle cx="605" cy="66" r="15" fill="#8affc6"/>
+  <path d="m598 66 5 5 9-11" stroke="#104247" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+
+  <!-- Дальний берег -->
+  <path fill="#447489" d="M0 97 108 62 148 90 169 78 196 98 264 60 313 98 344 86 378 103 421 84 448 99 492 81 553 103 570 94 599 103 689 69 780 117V132H0Z"/>
+  <path fill="#97ccca" d="m222 83 42-23 27 21-25-10-9 7 3-9zm-92-6-22-15-41 13 40-5zm269 17 22-10 14 8-14-3zm57 2 36-15 28 10-28-4z"/>
+  <path fill="#21506a" d="M0 67 74 75 172 114 205 108 244 111 324 91 413 120 478 107 535 114 676 82 810 122V130H0Z"/>
+  <path fill="url(#lake)" d="M0 124H1000V180H0Z"/>
+  <g fill="none" stroke-linecap="round">
+    <path stroke="#ffe199" stroke-width="3" d="M154 126h69m-47 5h24m-45 5h57m-44 6h21m9 0h8m-52 8h34m9 4h15"/>
+    <path stroke="#a2e8de" stroke-width="2" d="M254 130h30m18 8h64m39-10h9m26 5h42m-255 12h41m35 16h27m18-8h82m-36-7h25m-178 8h20m15 17h42m120-5h32m13-24h42"/>
+  </g>
+  <g fill="#11354b">
+    <path d="M0 78Q100 126 159 131L0 142ZM1000 88 711 97 462 129 1000 143Z"/>
+    <use xlink:href="#pine" transform="translate(95 89) scale(.5)"/>
+    <use xlink:href="#pine" transform="translate(116 101) scale(.4)"/>
+    <use xlink:href="#pine" transform="translate(559 94) scale(.4)"/>
+    <use xlink:href="#pine" transform="translate(586 100) scale(.32)"/>
+    <use xlink:href="#pine" transform="translate(644 75) scale(.7)"/>
+    <use xlink:href="#pine" transform="translate(667 87) scale(.5)"/>
+    <use xlink:href="#pine" transform="translate(888 38) scale(1.25)"/>
+    <use xlink:href="#pine" transform="translate(931 12) scale(1.8)"/>
+  </g>
+  <g fill="#0b2035">
+    <path d="M0 107Q68 130 134 147L251 180H0ZM383 180Q542 148 634 150L826 148 1000 107V180Z"/>
+    <use xlink:href="#pine" transform="translate(16 -9) scale(2.2)"/>
+    <use xlink:href="#pine" transform="translate(65 45) scale(1.3)"/>
+    <use xlink:href="#pine" transform="translate(99 105) scale(.55)"/>
+    <use xlink:href="#pine" transform="translate(851 66) scale(1.25)"/>
+    <use xlink:href="#pine" transform="translate(906 81) scale(1.1)"/>
+    <use xlink:href="#pine" transform="translate(981 -16) scale(2.5)"/>
+  </g>
+
+  <!-- Медведь за ноутбуком -->
+  <g stroke="#101c2c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="url(#fur)" d="M738 106Q712 123 717 156H817Q821 118 786 96Z"/>
+    <path fill="#e66839" d="M773 103Q811 110 841 89L837 102 852 105Q815 128 775 115Z"/>
+    <path fill="#ff8546" d="M732 94Q756 106 793 88L800 105Q759 125 726 109Z"/>
+    <circle cx="740" cy="52" r="16" fill="url(#fur)"/>
+    <path fill="url(#fur)" d="M722 75Q727 35 768 36Q806 36 810 73Q817 107 766 107Q708 108 722 75Z"/>
+    <path fill="#f1a05b" d="M784 47C787 26 816 29 817 48Q817 64 802 66"/>
+    <path fill="#763934" stroke="none" d="M791 49Q799 37 806 46Q812 54 801 59Z"/>
+    <ellipse cx="743" cy="91" rx="25" ry="15" fill="#ffdb99" stroke="none"/>
+    <path fill="#101c2c" d="M724 82Q728 78 737 81Q735 89 731 89Q725 88 724 82Z"/>
+    <path d="M732 89Q735 99 747 91" fill="none" stroke-width="2.6"/>
+    <path d="M734 69v4m29-3v5" stroke-width="5"/>
+    <path d="M765 84h6" stroke="#eb8551" stroke-width="4"/>
+    <path fill="url(#fur)" d="M792 132Q777 117 754 137Q738 137 735 154H786"/>
+    <path fill="#314660" d="M692 151H783V158H692Z"/>
+    <path fill="#304963" d="M651 104H727L744 157H668Z"/>
+    <path fill="none" stroke="#91dacb" stroke-width="3" d="M655 107H725L740 154"/>
+    <path d="m687 125 8 6-6 6m12 0h8" stroke="#a3ffe2" stroke-width="3" fill="none"/>
+  </g>
+</svg>
