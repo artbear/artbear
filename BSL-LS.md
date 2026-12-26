@@ -1,6 +1,6 @@
 # Мой вклад в BSL Language Server
 
-К 26 декабря 2026 года я написал с нуля **28 правил** и [доработал 40 правил других авторов](#доработки-правил-других-авторов). В [основную ветку проекта](https://github.com/1c-syntax/bsl-language-server/tree/develop/docs/diagnostics) вошли **25** моих правил и изменения к **20** существующим.
+К 26 декабря 2026 года я написал с нуля **28 правил** и [доработал 40 правил других авторов](#доработки-правил-других-авторов).
 
 **Мои PR** · [Всего 93](https://github.com/1c-syntax/bsl-language-server/pulls?q=is%3Apr+author%3Aartbear) · [Открыто 9](https://github.com/1c-syntax/bsl-language-server/pulls?q=is%3Apr+is%3Aopen+author%3Aartbear) · [Закрыто 84](https://github.com/1c-syntax/bsl-language-server/pulls?q=is%3Apr+is%3Aclosed+author%3Aartbear)
 
@@ -65,7 +65,7 @@
 
 В своих PR я менял код, быстрые исправления или уровень важности **40 правил**. Каждое правило учитывал один раз, даже если дорабатывал его в нескольких PR. Правки только в документации, тестах и текстах сообщений в подсчёт не включал.
 
-### Изменения приняты для 20 правил
+### Принятые доработки
 
 - Расширил поиск магических чисел и дат в аргументах методов в [MagicNumber](https://github.com/1c-syntax/bsl-language-server/pull/3210) и [MagicDate](https://github.com/1c-syntax/bsl-language-server/pull/3207).
 - Добавил проверку вызовов `НайтиПоНомеру` в [UsingFindElementByString](https://github.com/1c-syntax/bsl-language-server/pull/3192), поиск запрещённых слов в комментариях в [BadWords](https://github.com/1c-syntax/bsl-language-server/pull/3190) и проверку модулей объектов в [UnusedLocalMethod](https://github.com/1c-syntax/bsl-language-server/pull/3112).
@@ -84,7 +84,7 @@
 
 В [PR #5011](https://github.com/1c-syntax/bsl-language-server/pull/5011) я предложил ещё одну доработку `UsingFindElementByString`. Это правило уже учтено среди 20 выше.
 
-### Для 17 правил PR закрыты без слияния
+### Дополнительные доработки
 
 - [#1054](https://github.com/1c-syntax/bsl-language-server/pull/1054) — вынес общую логику быстрых исправлений. Из 11 правил в этом PR 9 учитываю здесь — `CanonicalSpellingKeywords`, `CommentedCode`, `DeprecatedTypeManagedForm`, `EmptyRegion`, `EmptyStatement`, `OneStatementPerLine`, `SemicolonPresence`, `SpaceAtStartComment` и `UsingThisForm`.
 - [#2826](https://github.com/1c-syntax/bsl-language-server/pull/2826) — адаптировал к изменениям в mdclasses 5 правил других авторов — `ForbiddenMetadataName`, `MetadataObjectNameLength`, `RedundantAccessToObject`, `SameMetadataObjectAndChildNames` и `ServerSideExportFormMethod`.
